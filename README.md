@@ -7,12 +7,15 @@ requires:
 - samtools: http://www.htslib.org/
 - bedtools: https://bedtools.readthedocs.io/en/latest/content/installation.html
 
-You can install `LongcellPre` by `devtools`:
+## Hint
+This forked repository is intended to improve computing performance on High-Performance Computing (HPC) systems.
+
+Download git repo and unzip it for install
+In the unzipped directory, you can install `LongcellPre` and `Longcellsrc` by `devtools`:
 ```
-devtools::install_github("yuntianf/Longcellsrc")
-devtools::install_github("yuntianf/LongcellPre",dependencies=TRUE)
+devtools::install_local("Longcellsrc")
+devtools::install_local("LongcellPre",dependencies=TRUE)
 ```
-The singularity image for this package is under construction.
 
 ## Workflow
 The simplist way to run `LongcellPre` is to apply:
